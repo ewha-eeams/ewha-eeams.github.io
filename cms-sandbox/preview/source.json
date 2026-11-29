@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "06c0e30c694d8d45f4bc86ead1433aefc30ab71a86c83003714cd46e849fa32b",
+  "sha256": "87d7c84ea983fd865b0f95c47923747563a004036f07e1ee2ff63f805925e48d",
   "rows": [
     {
       "date": "2026-05-20",
@@ -448,6 +448,21 @@
       "composer_en": "",
       "work_order": "3",
       "work_title": "쉼",
+      "work_title_en": "",
+      "format": "2ch Tape",
+      "media_url": ""
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "concert2",
+      "title": "Soundscape 2026-Crossings",
+      "title_en": "",
+      "venue": "이화여자대학교 음악관 212호 EEAMS",
+      "venue_en": "",
+      "composer": "김현진<초청작곡가-연세대학교>",
+      "composer_en": "",
+      "work_order": "4",
+      "work_title": "Fractured Forms",
       "work_title_en": "",
       "format": "2ch Tape",
       "media_url": ""
