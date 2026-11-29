@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "659995ff79f75f23f78908267935ef186d2344fcd46015497867494ebfe74934",
+  "sha256": "93b1173696bf34b3afbbbe75887ffa597d6a012752b6036e4b7608cedcbfe5d1",
   "rows": [
     {
       "date": "2026-05-20",
@@ -419,7 +419,7 @@
       "work_order": "1",
       "work_title": "반복, 변형, 확장",
       "work_title_en": "",
-      "format": "for 2ch Tape",
+      "format": "2ch Tape",
       "media_url": ""
     },
     {
@@ -508,6 +508,36 @@
       "composer_en": "",
       "work_order": "7",
       "work_title": "Reflection [상]",
+      "work_title_en": "",
+      "format": "2ch Tape",
+      "media_url": ""
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "concert2",
+      "title": "Soundscape 2026-Crossings",
+      "title_en": "",
+      "venue": "이화여자대학교 음악관 212호 EEAMS",
+      "venue_en": "",
+      "composer": "이충민<초청작곡가-한국예술종합학교>",
+      "composer_en": "",
+      "work_order": "8",
+      "work_title": "Prayer",
+      "work_title_en": "",
+      "format": "2ch Tape",
+      "media_url": ""
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "concert2",
+      "title": "Soundscape 2026-Crossings",
+      "title_en": "",
+      "venue": "이화여자대학교 음악관 212호 EEAMS",
+      "venue_en": "",
+      "composer": "구민경",
+      "composer_en": "",
+      "work_order": "9",
+      "work_title": "사인파와 노이즈를 위한 잔상",
       "work_title_en": "",
       "format": "2ch Tape",
       "media_url": ""
