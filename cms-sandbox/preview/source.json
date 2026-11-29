@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "62ccc971910e437bdc4db40a24eeaed186a22830f4ade702245ca363b6df8e15",
+  "sha256": "545e4f371f8a31b8b8ec6c4bdff671b2ba537c6ef00a2b0253056e99e4a195aa",
   "rows": [
     {
       "date": "2026-05-20",
@@ -420,6 +420,21 @@
       "work_title": "반복, 변형, 확장",
       "work_title_en": "",
       "format": "for 2ch Tape",
+      "media_url": ""
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "concert2",
+      "title": "Soundscape 2026-Crossings",
+      "title_en": "",
+      "venue": "이화여자대학교 음악관 212호 EEAMS",
+      "venue_en": "",
+      "composer": "조수피아",
+      "composer_en": "",
+      "work_order": "2",
+      "work_title": "비인칭 호흡",
+      "work_title_en": "",
+      "format": "2ch Tape",
       "media_url": ""
     }
   ]
