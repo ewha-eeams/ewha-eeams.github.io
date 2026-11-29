@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "ed92914a1d7f03bb74ccfa4d8bac1cde3dbc2b1cfe8f22291972e12dc5f83fa7",
+  "sha256": "62ccc971910e437bdc4db40a24eeaed186a22830f4ade702245ca363b6df8e15",
   "rows": [
     {
       "date": "2026-05-20",
@@ -414,12 +414,12 @@
       "title_en": "",
       "venue": "이화여자대학교 음악관 212호 EEAMS",
       "venue_en": "",
-      "composer": ".",
-      "composer_en": ".",
+      "composer": "유하은",
+      "composer_en": "",
       "work_order": "1",
-      "work_title": ".",
-      "work_title_en": ".",
-      "format": ".",
+      "work_title": "반복, 변형, 확장",
+      "work_title_en": "",
+      "format": "for 2ch Tape",
       "media_url": ""
     }
   ]

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "kind": "paired-publication",
+  "copyOnly": false,
+  "digest": "88bf050d7df457c2f3145fd0c825d8487ac3c0252be2006cc122ca700fa1e87b",
+  "previousPublicCommit": "4437834a746c7a881caea4ef2b605e45349b3c6a",
+  "previousCmsCommit": "987b40a915dd2e4c805a758f1b8341684d6d2793",
+  "publicCommit": "50b10e3bdf6fa29d428d19f287fed8454c5a8504",
+  "source_sha256": "62ccc971910e437bdc4db40a24eeaed186a22830f4ade702245ca363b6df8e15",
+  "mapping": [
+    {
+      "cms_id": "326afb5d-67fc-4ec2-81cf-91b9434bb991",
+      "publicId": "2026-concert2",
+      "title": "Soundscape 2026-Crossings",
+      "existing": true
+    }
+  ]
+}
