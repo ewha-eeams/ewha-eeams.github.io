@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "93b1173696bf34b3afbbbe75887ffa597d6a012752b6036e4b7608cedcbfe5d1",
+  "sha256": "724a805beb842c144108c23a16b4037e92d5be7558a10de756da644a64f46b6e",
   "rows": [
     {
       "date": "2026-05-20",
@@ -537,7 +537,7 @@
       "composer": "구민경",
       "composer_en": "",
       "work_order": "9",
-      "work_title": "사인파와 노이즈를 위한 잔상",
+      "work_title": "잔상(殘像)",
       "work_title_en": "",
       "format": "2ch Tape",
       "media_url": ""
