@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "e3b686a427d756dc8d37a128cebd3c2713ab19fbe35153b46e0ed94ee40aa90d",
+  "sha256": "659995ff79f75f23f78908267935ef186d2344fcd46015497867494ebfe74934",
   "rows": [
     {
       "date": "2026-05-20",
@@ -495,6 +495,21 @@
       "work_title": "repetition",
       "work_title_en": "",
       "format": "Audiovisual and 8ch Tape",
+      "media_url": ""
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "concert2",
+      "title": "Soundscape 2026-Crossings",
+      "title_en": "",
+      "venue": "이화여자대학교 음악관 212호 EEAMS",
+      "venue_en": "",
+      "composer": "박정연",
+      "composer_en": "",
+      "work_order": "7",
+      "work_title": "Reflection [상]",
+      "work_title_en": "",
+      "format": "2ch Tape",
       "media_url": ""
     }
   ]
