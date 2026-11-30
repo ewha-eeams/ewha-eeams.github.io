@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "b2fccecefd29d9b93026f4f1f5978ce1d58267633995319fa808e5fdf3444dcd",
+  "sha256": "a80cfc649682dcc1c5b8ce2d05538569e3feb9afdacf5e51222702ac77769c24",
   "rows": [
     {
       "date": "2026-05-20",
@@ -414,10 +414,10 @@
       "title_en": "",
       "venue": "이화여자대학교 음악관 212호 EEAMS",
       "venue_en": "",
-      "composer": "유하은",
+      "composer": "조수피아",
       "composer_en": "",
       "work_order": "1",
-      "work_title": "반복, 변형, 확장",
+      "work_title": "비인칭 호흡",
       "work_title_en": "",
       "format": "2ch Tape",
       "media_url": ""
@@ -504,10 +504,10 @@
       "title_en": "",
       "venue": "이화여자대학교 음악관 212호 EEAMS",
       "venue_en": "",
-      "composer": "조수피아",
+      "composer": "유하은",
       "composer_en": "",
       "work_order": "7",
-      "work_title": "비인칭 호흡",
+      "work_title": "반복, 변형, 확장",
       "work_title_en": "",
       "format": "2ch Tape",
       "media_url": ""
