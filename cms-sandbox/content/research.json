@@ -62,7 +62,7 @@
     },
     {
       "title": "Oscillator Curve Lab",
-      "project_group": "Curve Lab",
+      "project_group": "Creative tools",
       "status": "Prototype",
       "description": "기본 주파수, 오실레이터 편차, 스펙트럼 기울기의 변화를 시간 축 위에서 곡선으로 설계하는 모듈",
       "url": "https://hyunsukjun.github.io/oscillator-curve-lab/",
