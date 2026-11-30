@@ -50,7 +50,7 @@
     },
     {
       "title": "Spectral Curve Lab",
-      "project_group": "Curve Lab",
+      "project_group": "Creative tools",
       "status": "Prototype",
       "description": "스펙트럼 이동, 확장, 블러, 배음성, 프리즈의 변화를 시간 축 위에서 곡선으로 설계하는 모듈",
       "url": "https://hyunsukjun.github.io/spectral-curve-lab/",
