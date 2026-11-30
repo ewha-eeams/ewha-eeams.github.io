@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sha256": "724a805beb842c144108c23a16b4037e92d5be7558a10de756da644a64f46b6e",
+  "sha256": "96370f686f6f0e2a6af6fe5b076ff05942100cb9387a1ba962a56acac2e5245a",
   "rows": [
     {
       "date": "2026-05-20",
@@ -540,6 +540,21 @@
       "work_title": "잔상(殘像)",
       "work_title_en": "",
       "format": "2ch Tape",
+      "media_url": ""
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "concert2",
+      "title": "Soundscape 2026-Crossings",
+      "title_en": "",
+      "venue": "이화여자대학교 음악관 212호 EEAMS",
+      "venue_en": "",
+      "composer": "조서연",
+      "composer_en": "",
+      "work_order": "10",
+      "work_title": "삶은…알",
+      "work_title_en": "",
+      "format": "Audiovisual and 2ch Tape",
       "media_url": ""
     }
   ]

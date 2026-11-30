@@ -238,7 +238,7 @@
           "type": "string",
           "hidden": true,
           "readonly": true,
-          "default": "724a805beb842c144108c23a16b4037e92d5be7558a10de756da644a64f46b6e"
+          "default": "96370f686f6f0e2a6af6fe5b076ff05942100cb9387a1ba962a56acac2e5245a"
         }
       ]
     },
@@ -851,7 +851,7 @@
           "type": "string",
           "hidden": true,
           "readonly": true,
-          "default": "724a805beb842c144108c23a16b4037e92d5be7558a10de756da644a64f46b6e"
+          "default": "96370f686f6f0e2a6af6fe5b076ff05942100cb9387a1ba962a56acac2e5245a"
         }
       ]
     },
