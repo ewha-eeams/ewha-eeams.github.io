@@ -38,7 +38,7 @@
     },
     {
       "title": "Granular Curve Lab",
-      "project_group": "Curve Lab",
+      "project_group": "Creative tools",
       "status": "Prototype",
       "description": "그레인 재생 위치, 크기, 밀도, 피치 범위를 시간 축 위에서 곡선으로 설계하는 모듈",
       "url": "https://hyunsukjun.github.io/granular-curve-lab/",
