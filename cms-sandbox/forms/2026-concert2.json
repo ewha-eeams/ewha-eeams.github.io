@@ -15,6 +15,11 @@
       "format": "2ch Tape"
     },
     {
+      "composer": "유하은",
+      "work_title": "반복, 변형, 확장",
+      "format": "2ch Tape"
+    },
+    {
       "composer": "조서연",
       "work_title": "삶은…알",
       "format": "Audiovisual and 2ch Tape"
@@ -40,11 +45,6 @@
       "format": "Audiovisual and 8ch Tape"
     },
     {
-      "composer": "유하은",
-      "work_title": "반복, 변형, 확장",
-      "format": "2ch Tape"
-    },
-    {
       "composer": "이충민<초청작곡가-한국예술종합학교>",
       "work_title": "Prayer",
       "format": "2ch Tape"
@@ -52,6 +52,11 @@
     {
       "composer": "구민경",
       "work_title": "잔상(殘像)",
+      "format": "2ch Tape"
+    },
+    {
+      "composer": "박정연",
+      "work_title": "Reflection [상]",
       "format": "2ch Tape"
     }
   ],
