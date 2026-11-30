@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "copyOnly": false,
+  "publicationType": "paired-content-publication",
+  "kind": "research",
+  "digest": "aff947b27145f86b58c7154ab6cb44c9d99987eb53e0f8e8a463257581f71c45",
+  "previousPublicCommit": "3f1183ae061cb222c98b63c8133b423cff21aaec",
+  "previousCmsCommit": "58371e5338dcc5e8c164b62d66d632f0302a2135",
+  "publicCommit": "34e95905dbf5cfeacb9b51032383b7b65e95d3ee",
+  "source_sha256": "cd87502fc7e8ca544f02e9f65fa212df1166002c8577f60825bbeca6f388f02a",
+  "mapping": []
+}
