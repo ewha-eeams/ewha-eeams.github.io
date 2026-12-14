@@ -145,6 +145,18 @@
       "description_en": "A career seminar on exploring new sounds, integrating them into compositions, and life as a composer.\n18:00 · EEAMS, Room 212, Music Building, Ewha Womans University",
       "slug": "lecture1",
       "origin_key": "education-0011"
+    },
+    {
+      "origin_key": "",
+      "title": "EEAMS Winter Workshop 2026",
+      "date": "2026-12-17",
+      "type": "워크숍",
+      "speaker": "장준호, 전현석, 도하나",
+      "description": "2026 〈미디어 뮤직〉 겨울 프로그램입니다. 워크숍 2개와 특강 2개가 이화여자대학교 컴퓨터음악실 211호에서 열립니다.\n\n워크숍 | 12월 17일(목)·18일(금)·21일(월)\n• 11:00–12:30  Jitter를 활용한 기초 영상 입문 (장준호) — Max의 Jitter로 실시간 영상 처리와 제어의 기초를 실습합니다.\n• 14:00–15:30  SuperCollider 3 입문 (전현석) — SuperCollider의 기본 사용법과 소리 합성, 오디오 신호 처리의 기초를 익힙니다.\n\n특강 | 12월 22일(화)\n• 11:00–12:30  Jitter를 활용한 작품 제작 (장준호) — 워크숍 I과 연계해 실시간 영상 처리를 활용한 작품 제작 사례를 살펴봅니다.\n• 14:00–15:30  청취의 진화 (도하나) — 고정매체와 라이브 매체에서의 청취, AI와의 협업에서 나타나는 ‘청취 없는 청취’를 살펴봅니다.",
+      "title_en": "",
+      "speaker_en": "",
+      "description_en": "",
+      "materials": "/cms-sandbox/media/education/editor/b32244be59e663575b7c80400b1ff6c8e5142c54fa350e70ea799ea472295123-eeams-winter-workshop-2026-poster-poster.pdf"
     }
   ],
   "source_sha256": "14107f57950f22d7aee244e53e70e72e1cceb44eabe273b95cd7481ea17f32ea"
