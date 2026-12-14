@@ -147,7 +147,7 @@
       "origin_key": "education-0011"
     },
     {
-      "origin_key": "",
+      "origin_key": "education-0012",
       "title": "EEAMS Winter Workshop 2026",
       "date": "2026-12-17",
       "type": "워크숍",
@@ -156,8 +156,9 @@
       "title_en": "",
       "speaker_en": "",
       "description_en": "",
-      "materials": "/cms-sandbox/media/education/editor/b32244be59e663575b7c80400b1ff6c8e5142c54fa350e70ea799ea472295123-eeams-winter-workshop-2026-poster-poster.pdf"
+      "materials": "/cms-sandbox/media/education/cms/45b3cb7d2d7c65259538aa2c48efb7af0bef06aa-poster.pdf",
+      "slug": "event1"
     }
   ],
-  "source_sha256": "14107f57950f22d7aee244e53e70e72e1cceb44eabe273b95cd7481ea17f32ea"
+  "source_sha256": "73dc2e6bc51910ddfc31037a1dfe5635d41c4f88bd86954d0108037b995f19eb"
 }

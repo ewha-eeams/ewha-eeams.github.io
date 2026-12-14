@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "copyOnly": false,
+  "publicationType": "paired-content-publication",
+  "kind": "education",
+  "digest": "c750412dd666eccea3448bc439291587802cfd5283540f08069caf61c6de4f4c",
+  "previousPublicCommit": "efef8dada6cdfeb99bc56e25d126d2361b91b6af",
+  "previousCmsCommit": "d7b4a9ae4aff1304911077ef2bb2a35a411fb4eb",
+  "publicCommit": "cf6135b82be0979b3addd071c03f646543d181a9",
+  "source_sha256": "73dc2e6bc51910ddfc31037a1dfe5635d41c4f88bd86954d0108037b995f19eb",
+  "mapping": [
+    {
+      "label": "EEAMS Summer Workshop 2026",
+      "publicId": "2026-workshop1",
+      "added": false
+    },
+    {
+      "label": "뇌 데이터를 활용한 듣는 음악에서 경험하는 음악으로",
+      "publicId": "2026-lecture1",
+      "added": false
+    },
+    {
+      "label": "AI-assisted Music Producing",
+      "publicId": "2025-workshop1",
+      "added": false
+    },
+    {
+      "label": "Annesley Black 초청 세미나: Permeable Boundaries",
+      "publicId": "2025-lecture8",
+      "added": false
+    },
+    {
+      "label": "작곡가와 AI: 그만두거나 살아남거나",
+      "publicId": "2025-lecture7",
+      "added": false
+    },
+    {
+      "label": "예술, 살아서 꿈틀거리기: 질서에서 몸으로, 그리고 존재로",
+      "publicId": "2025-lecture6",
+      "added": false
+    },
+    {
+      "label": "음악으로 탐색하는 직업 이야기: feat. 게임 음악 하는 사람들",
+      "publicId": "2025-lecture5",
+      "added": false
+    },
+    {
+      "label": "곡은 어떻게 시작되는가: 생각이 음악이 되기까지",
+      "publicId": "2025-lecture4",
+      "added": false
+    },
+    {
+      "label": "소리로 세상을 전달하다: 사운드·공간·융합예술의 세계",
+      "publicId": "2025-lecture3",
+      "added": false
+    },
+    {
+      "label": "영화음악 제작과정: 장·단편영화 그리고 다큐를 중심으로",
+      "publicId": "2025-lecture2",
+      "added": false
+    },
+    {
+      "label": "장준호의 Audio-Visualization 그리고 작곡가로서의 삶",
+      "publicId": "2025-lecture1",
+      "added": false
+    },
+    {
+      "label": "EEAMS Winter Workshop 2026",
+      "publicId": "2026-event1",
+      "added": true
+    }
+  ]
+}
